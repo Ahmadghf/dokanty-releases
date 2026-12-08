@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" dir="rtl">
 
 <img src="https://dokanty-api-production-f069.up.railway.app/favicon.svg" width="96" alt="دكّانتي" />
 
